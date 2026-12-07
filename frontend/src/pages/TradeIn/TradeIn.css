@@ -1,0 +1,20 @@
+.trade-in {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 2);
+}
+
+
+@media (max-width: 960px) {
+    .leasing-section-content1-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .leasing-section-content1-grid-left {
+        display: none;
+    }
+
+    .leasing-section-content1 {
+        gap: clamp(40px, calc(var(--index) * 3), 60px);
+    }
+}

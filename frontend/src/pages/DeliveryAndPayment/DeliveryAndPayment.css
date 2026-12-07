@@ -1,0 +1,93 @@
+.delivery-and-payment {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 1);
+}
+
+.delivery-and-payment-content {
+    background: var(--black);
+    padding-top: calc(var(--index) * 2);
+    padding-bottom: calc(var(--index) * 2);
+}
+
+.delivery-and-payment-content h1,
+.delivery-and-payment-content h2,
+.delivery-and-payment-content p {
+    color: #fff;
+}
+
+.delivery-and-payment-content-pay {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-row-gap: calc(var(--index) * 5);
+}
+
+.delivery-and-payment-content-pay-right {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 1);
+}
+
+.delivery-and-payment-content-pay-right-item {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * .3);
+    width: 70%;
+}
+
+.delivery-and-payment-content-pay-right-item p {
+    color: rgba(255,255,255,.6);
+}
+
+
+
+
+.delivery-and-payment-video {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: calc(var(--index) * 1);
+}
+
+.delivery-and-payment-video-item {
+    overflow: hidden;
+    border-radius: calc(var(--index) * .5);
+    max-height: calc(var(--index) * 15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.delivery-and-payment-video-item img {
+    width: 100%;
+}
+
+.delivery-and-payment-video-item video {
+    height: 100%;
+}
+
+.delivery-and-payment-content-pay-right-itemimages img {
+    height: 45px;
+}
+
+
+
+@media (max-width: 900px) {
+    .delivery-and-payment-content-pay {
+        grid-template-columns: 1fr;
+        grid-row-gap: calc(var(--index) * 1);
+    }
+
+    .delivery-and-payment-content-pay-left-mobile-margin {
+        margin-top: calc(var(--index) * 3);
+    }
+
+    .delivery-and-payment-video {
+        grid-template-columns: 1fr;
+        grid-row-gap: calc(var(--index) * 1);
+    }
+
+    .delivery-and-payment-video-item video {
+        width: 100%;
+        height: unset;
+    }
+}

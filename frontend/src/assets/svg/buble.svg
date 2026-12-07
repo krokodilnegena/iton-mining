@@ -1,0 +1,26 @@
+<svg width="703" height="703" viewBox="0 0 703 703" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_178_6)">
+<rect width="703" height="703" rx="351.5" fill="#541A19"/>
+<g filter="url(#filter0_f_178_6)">
+<ellipse cx="311.5" cy="351.5" rx="268.5" ry="251.5" fill="#171717"/>
+</g>
+<g filter="url(#filter1_f_178_6)">
+<ellipse cx="274" cy="366.5" rx="215" ry="201.5" fill="#171717"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_178_6" x="-206.3" y="-149.3" width="1035.6" height="1001.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="124.65" result="effect1_foregroundBlur_178_6"/>
+</filter>
+<filter id="filter1_f_178_6" x="-133.3" y="-27.3" width="814.6" height="787.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="96.15" result="effect1_foregroundBlur_178_6"/>
+</filter>
+<clipPath id="clip0_178_6">
+<rect width="703" height="703" rx="351.5" fill="white"/>
+</clipPath>
+</defs>
+</svg>

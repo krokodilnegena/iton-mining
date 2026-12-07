@@ -1,0 +1,14 @@
+.default-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--main-color);
+    padding: clamp(11px, calc(var(--index) * .4), 40px);
+    border-radius: 5px;
+    color: #fff;
+    transition: .2s all ease;
+
+    &:hover {
+        background: var(--main-color-hover);
+    }
+}

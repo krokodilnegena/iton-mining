@@ -1,0 +1,355 @@
+.detail-asic-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-asic-section-asic-slider {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.detail-asic-section-asic-slider-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detail-asic-section-asic-slider-tab {
+  width: 80px;
+  height: 80px;
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.detail-asic-section-asic-slider-tab.active {
+  border-color: #000;
+}
+
+.detail-asic-section-asic-slider-tab img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-asic-section-asic-slider-main {
+  border-radius:10px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,.2);
+}
+
+.detail-asic-section-asic-slider-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+
+.detail-asic-section-top-container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-column-gap: calc(var(--index) * 1);
+    padding-bottom: calc(var(--index) * 3);
+}
+
+.detail-asic-section-asic-info-properties {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, calc(var(--index) * .3), 40px);
+}
+
+.detail-asic-section-asic-info-properties-con {
+    display: flex;
+    width: 100%;
+    align-items: end;
+    gap: calc(var(--index) * .1);
+}
+
+.detail-asic-section-asic-info-properties-con p {
+    width: 100%;
+    border: 1px dashed rgba(0,0,0,.2);
+    margin-bottom: 3px;
+}
+
+.detail-asic-section-asic-info {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(25px, calc(var(--index) * .5), 60px);
+}
+
+.detail-asic-section-asic-info h1 {
+    font-family: 'b1';
+    font-size: clamp(25px, calc(var(--index) * 1.2), 50px);
+    margin-bottom: calc(var(--index) * .5);
+}
+
+.detail-asic-section-asic-info-hash h3,
+.detail-asic-section-asic-info-properties h3 {
+    font-family: 'b1';
+    font-size: clamp(13px, calc(var(--index) * .5), 23px);
+}
+
+.detail-asic-section-asic-info-properties-con span {
+    font-size: clamp(11px, calc(var(--index) * .47), 20px);
+    text-wrap-mode: nowrap;
+}
+
+.detail-asic-section-asic-info-hash {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, calc(var(--index) * .3), 40px);
+}
+
+.detail-asic-section-asic-info-hash-links {
+    display: flex;
+    gap: clamp(3px, calc(var(--index) * .1), 10px);
+    align-items: center;
+}
+
+.detail-asic-section-asic-info-hash-links a {
+    display: block;
+    width: fit-content;
+    padding: clamp(6px, calc(var(--index) * .2), 20px) clamp(12px, calc(var(--index) * .5), 30px);
+    font-size: clamp(13px, calc(var(--index) * .5), 23px);
+    border: 1px solid rgba(0,0,0,.2);
+    border-radius: 5px;
+    transition: .2s all ease;
+
+    &:hover {
+        border: 1px solid var(--main-color-hover);
+    }
+}
+
+.detail-asic-section-asic-info-hash-links a.atv {
+    border: 1px solid var(--main-color);
+}
+
+
+
+
+
+
+.detail-asic-section-asic-order {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 1);
+}
+
+.detail-asic-section-asic-order-price {
+    padding: calc(var(--index) * 1);
+    background: #F5F4F4;
+    border-radius: calc(var(--index) * .5);
+}
+
+.detail-asic-section-asic-order-price h1 {
+    font-family: 'b1';
+    font-size: clamp(25px, calc(var(--index) * 1.2), 60px);
+}
+
+.detail-asic-section-asic-order-price a {
+    display: block;
+    background: var(--main-color);
+    color: #fff;
+    padding: calc(var(--index) * .7);
+    text-align: center;
+    border-radius: calc(var(--index) * .3);
+    transition: .2s all ease;
+
+    &:hover {
+        background: var(--main-color-hover);
+    }
+}
+
+.detail-asic-section-asic-order-price {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, calc(var(--index) * .3), 40px);
+}
+
+.detail-asic-section-asic-order-price-trade-in {
+    background: #fff;
+    border-radius: calc(var(--index) * .3);
+    padding: calc(var(--index) * .5);
+    display: flex;
+    align-items: center;
+    gap: calc(var(--index) * .2);
+    border: 1px solid rgba(0,0,0,.1);
+}
+
+.detail-asic-section-asic-order-price-trade-in p {
+    background: var(--blue);
+    color: #fff;
+    border-radius: calc(var(--index) * .2);
+    padding: clamp(13px, calc(var(--index) * .5), 23px) clamp(8px, calc(var(--index) * .3), 18px);
+    font-size: clamp(13px, calc(var(--index) * .5), 23px);
+}
+
+.detail-asic-section-asic-order-price-trade-in-text h4 {
+    font-family: 'b1';
+    font-size: clamp(13px, calc(var(--index) * .42), 30px);
+    color: var(--blue);
+}
+
+.detail-asic-section-asic-order-price-trade-in-text span {
+    font-size: clamp(11px, calc(var(--index) * .36), 30px);
+    color: rgba(0,0,0,.6);
+}
+
+.detail-asic-section-asic-order-price-description {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * .3);
+}
+
+.detail-asic-section-asic-order-price-description p {
+    display: flex;
+    gap: calc(var(--index) * .2);
+    color: rgba(0,0,0,.7);
+    font-family: 'r1';
+    font-size: clamp(14px, calc(var(--index) * .56), 26px);
+}
+
+.detail-asic-section-asic-order-price-description span {
+    font-family: 'r1';
+    font-size: clamp(14px, calc(var(--index) * .56), 26px);
+}
+
+
+
+
+
+
+
+.detail-asic-section-top-container-properties {
+    background: #F5F4F4;
+    padding-top: calc(var(--index) * 1);
+    padding-bottom: calc(var(--index) * 1);
+}
+
+
+.detail-asic-section-top-container-properties-product-tabs-buttons {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.detail-asic-section-top-container-properties-product-tabs-buttons button {
+  padding: 12px 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.5;
+  font-size: clamp(12px, calc(var(--index) * .56), 26px);
+  font-family: 'b1';
+}
+
+.detail-asic-section-top-container-properties-product-tabs-buttons button.tab-active {
+  opacity: 1;
+  color: var(--main-color);
+  border-bottom: 2px solid var(--main-color);
+}
+
+.detail-asic-section-top-container-properties-product-tabs-content-characteristics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-column-gap: calc(var(--index) * 1);
+  grid-row-gap: calc(var(--index) * .5);
+}
+
+.detail-asic-section-top-container-properties-product-tabs-content-characteristics span {
+    font-size: clamp(11px, calc(var(--index) * .5), 20px);
+}
+
+.detail-asic-section-tabs-content {
+    padding-top: calc(var(--index) * 2);
+}
+
+.detail-asic-section-tabs-content p {
+    font-size: clamp(13px, calc(var(--index) * .5), 23px);
+}
+
+.detail-asic-section-tabs-content h1 {
+    font-size: calc(var(--index) * .8);
+    font-family: 'b1';
+    margin-bottom: calc(var(--index) * .5);
+}
+
+.detail-asic-section-tabs-content h3 {
+    font-size: calc(var(--index) * .8);
+    font-family: 'b1';
+}
+
+.detail-asic-section-tabs-content-pay-way p {
+    margin-bottom: calc(var(--index) * .5);
+}
+
+.detail-asic-section-tabs-content-description {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 1);
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1320px) {
+    .detail-asic-section-top-container {
+        grid-template-columns: 1fr;
+        grid-row-gap: clamp(20px, calc(var(--index) * 1), 50px);
+    }
+
+    .detail-asic-section-asic-slider {
+        flex-direction: column-reverse;
+    }
+
+    .detail-asic-section-asic-slider-tabs {
+        flex-direction: row;
+    }
+
+    .detail-asic-section-asic-slider-main {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .detail-asic-section-asic-slider-main img {
+        max-width: clamp(300px, calc(var(--index) * 20), 1000px);
+    }
+
+    .detail-asic-section-asic-info-all-properties {
+        display: none;
+    }
+
+    .detail-asic-section-asic-info h1 {
+        margin-bottom: 0;
+    }
+
+    .detail-asic-section-asic-order-price-trade-in {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 550px) {
+    .pay-way-media {
+        display: none;
+    }
+
+    .detail-asic-section-top-container-properties-product-tabs-content-characteristics {
+        grid-template-columns: 1fr;
+    }
+}

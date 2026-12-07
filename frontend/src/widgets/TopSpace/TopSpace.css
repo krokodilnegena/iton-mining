@@ -1,0 +1,3 @@
+.top-space {
+    height: calc(clamp(107px, calc(var(--index) * 4.8), 600px) + calc(var(--index) * 1));
+}

@@ -1,0 +1,337 @@
+.logistic-section-big-text {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logistic-section-big-text h1 {
+    text-align: center;
+    font-family: 'b1';
+    width: 80%;
+}
+
+.logistic-section-transport {
+    background: var(--gray);
+    padding-top: calc(var(--index) * 1.5);
+    padding-bottom: calc(var(--index) * 1.5);
+    display: grid;
+    grid-template-columns: .9fr 1.4fr;
+    grid-column-gap: calc(var(--index) * 1);
+}
+
+.logistic-section-transport-left h1 {
+    font-family: 'b1';
+}
+
+.logistic-section-transport-right {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) *.5);
+}
+
+.logistic-section-transport-right-container {
+    background: #fff;
+    border-radius: calc(var(--index) * .8);
+    padding: calc(var(--index) * 1);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(15px, calc(var(--index) *.5), 50px);
+}
+
+.logistic-section-transport-right h1 {
+    font-family: 'b1';
+    margin-bottom: calc(var(--index) * .5);
+}
+
+.logistic-section-transport-right p {
+    color: rgba(0,0,0, .7);
+}
+
+.logistic-section-transport-right-item {
+    border: 1px solid rgba(0,0,0, .2);
+    padding: calc(var(--index) * .5);
+    border-radius: calc(var(--index) * .3);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, calc(var(--index) * .5), 40px);
+}
+
+.logistic-section-transport-right-item-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logistic-section-transport-right-item-top h2 {
+    font-family: 'b1';
+}
+
+.logistic-section-transport-right-item-top p {
+    border: 1px dashed rgba(0,0,0, .1);
+    width: 60%;
+}
+
+.logistic-section-transport-right-item-middle {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logistic-section-transport-right-item-bottom {
+    width: 50%;
+    background: var(--gray);
+    padding: calc(var(--index) * 1) calc(var(--index) * .5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: calc(var(--index) * .2);
+    border: 1px solid rgba(0,0,0, .1);
+}
+
+.logistic-section-transport-right-item-bottom p {
+    color: #000;
+    line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+.logistic-section-tamojnya {
+    background: var(--black);
+    padding-top: calc(var(--index) * 2);
+    padding-bottom: calc(var(--index) * 2);
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 5);
+}
+
+.logistic-section-tamojnya-item-grid1 {
+    display: grid;
+    grid-template-columns: 1fr 3.2fr;
+}
+
+.logistic-section-tamojnya-item-left {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * .5);
+}
+
+.logistic-section-tamojnya-item-left h1 {
+    color: #fff;
+    font-family: 'b1';
+}
+
+.logistic-section-tamojnya-item-left p {
+    color: rgba(255,255,255, .6);
+}
+
+.logistic-section-tamojnya-item-right {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 1);
+}
+
+.logistic-section-tamojnya-item-right-item {
+    border: 1px solid #fff;
+    padding: clamp(25px, calc(var(--index) * 1), 60px);
+    border-radius: calc(var(--index) * .5);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(15px, calc(var(--index) * .5), 60px);
+}
+
+.logistic-section-tamojnya-item-right-item img {
+    width: clamp(30px, calc(var(--index) * 1.5), 100px);
+}
+
+.logistic-section-tamojnya-item-right-item h2 {
+    color: #fff;
+    font-family: 'b1';
+}
+
+.logistic-section-tamojnya-item-right-item p {
+    color: rgba(255,255,255, .6);
+}
+
+
+
+
+
+
+
+.logistic-section-tamojnya-item-grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1.8fr 2fr;
+    grid-column-gap: calc(var(--index) * 2);
+}
+
+.logistic-section-tamojnya-item-right-text {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * .5);
+}
+
+.logistic-section-tamojnya-item-right-text h2 {
+    color: #fff;
+    font-family: 'b1';
+}
+
+.logistic-section-tamojnya-item-right-text ul {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * .5);
+}
+
+.logistic-section-tamojnya-item-right-text ul li {
+    list-style: inside;
+    color: rgba(255,255,255, .6);
+}
+
+.logistic-section-tamojnya-item-last {
+    display: flex;
+    gap: calc(var(--index) * 1);
+    background: var(--gray);
+    padding: calc(var(--index) * 1);
+    border-radius: calc(var(--index) * .5);
+}
+
+.logistic-section-tamojnya-item-last-left {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(15px, calc(var(--index) * .5), 40px);
+}
+
+.logistic-section-tamojnya-item-last-left h1 {
+    font-family: 'b1';
+}
+
+.logistic-section-tamojnya-item-last-left p {
+    color: rgba(0,0,0, .7);
+}
+
+
+
+
+
+
+
+
+.logistic-section-tamojnya-slider {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * 2);
+}
+
+.logistic-section-tamojnya-slider-title {
+    color: #fff;
+}
+
+.logistic-section-tamojnya-slider-container-item-photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-height: clamp(350px, calc(var(--index) * 17), 700px);
+    max-height: calc(var(--index) * 17);
+    border-radius: calc(var(--index) * .5);
+    min-width: 250px;
+}
+
+.logistic-section-tamojnya-slider-container-item-photo img {
+  height: 530px;
+}
+
+.logistic-section-tamojnya-slider-container-item-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    min-height: calc(var(--index) * 17);
+    max-height: calc(var(--index) * 17);
+    gap: calc(var(--index) * .5);
+    border-right: 1px solid rgba(255,255,255, .2);
+    padding-right: calc(var(--index) * .5);
+}
+
+.logistic-section-tamojnya-slider-container-item-text h1,
+.logistic-section-tamojnya-slider-container-item-text p {
+    color: #fff;
+}
+
+.logistic-section-tamojnya-slider-container-item-text p {
+    opacity: .6;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1400px) {
+    .logistic-section-transport {
+        grid-template-columns: 1fr;
+        grid-row-gap: calc(var(--index) * 2);
+    }
+}
+
+@media (max-width: 1250px) {
+    .logistic-section-tamojnya-item-grid1 {
+        grid-template-columns: 1fr;
+        grid-row-gap: calc(var(--index) * 2);
+    }
+
+    .logistic-section-tamojnya-item-left br {
+        display: none;
+    }
+}
+
+@media (max-width: 1150px) {
+    .logistic-section-big-text {
+        min-height: unset;
+        padding: clamp(70px, calc(var(--index) * 4), 150px) 0;
+    }
+
+    .logistic-section-tamojnya-item-grid2 {
+        grid-template-columns: 1fr;
+        grid-row-gap: calc(var(--index) * 2);
+    }
+
+    .logistic-section-tamojnya-item-last {
+        justify-content: space-between;
+    }
+}
+
+
+@media (max-width: 750px) {
+    .logistic-section-big-text h1 {
+        width: 98%;
+    }
+
+    .logistic-section-transport-right-item-bottom {
+        width: 100%;
+    }
+
+    .logistic-section-tamojnya-item-last img {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .logistic-section-tamojnya-slider-title {
+        font-size: 26px;
+    }
+
+    h1.logistic-section-tamojnya-slider-title br {
+        display: none;
+    }
+}

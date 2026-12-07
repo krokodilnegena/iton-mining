@@ -1,0 +1,23 @@
+.under-asic-section-plus-item {
+    background: #fff;
+    padding: calc(var(--index) * .5) calc(var(--index) * 1);
+    border-radius: calc(var(--index) * .5);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: clamp(20px, calc(var(--index) * 1), 50px);
+    min-height: clamp(200px, calc(var(--index) * 12), 400px);
+    position: relative;
+}
+
+.under-asic-section-plus-item h1 {
+    font-family: 'b1';
+    font-size: clamp(20px, calc(var(--index) * 1.3), 50px);
+}
+
+.under-asic-section-plus-item img {
+    width: clamp(30px, calc(var(--index) * 1.2), 50px);
+    position: absolute;
+    top: calc(var(--index) * 1);
+    right: calc(var(--index) * 1);
+}

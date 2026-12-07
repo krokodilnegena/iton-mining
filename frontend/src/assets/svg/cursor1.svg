@@ -1,0 +1,5 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="60" height="60" rx="30" fill="#E2201E"/>
+<rect x="21" y="29" width="17" height="2" fill="white" fill-opacity="0.54"/>
+<rect x="29" y="38" width="17" height="2" transform="rotate(-90 29 38)" fill="white" fill-opacity="0.54"/>
+</svg>

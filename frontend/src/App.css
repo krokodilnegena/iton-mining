@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'r2';
+}
+
+:root {
+  --index: calc(1vh + 1vw);
+  --inner: -1;
+
+  --main-color: #E2201E;
+  --main-color-hover: #be1310;
+  --gray: #F5F4F4;
+  --dark-gray: #e0e0e0;
+  --h1-color: #404040;
+
+  --blue: #2596E6;
+
+  --black: #171717;
+}
+
+@font-face {
+  font-family: 'b1';
+  src: url('./assets/fonts/Bold/ActayWide-Bold.otf');
+}
+
+@font-face {
+  font-family: 'b2';
+  src: url('./assets/fonts/Akony/AKONY.otf');
+}
+
+@font-face {
+  font-family: 'b3';
+  src: url('./assets/fonts/SSFBreakthrough/SSFBreakthrough-Bold.ttf');
+}
+
+@font-face {
+  font-family: 'r1';
+  src: url('./assets/fonts/Regular/Actay-Regular.otf');
+}
+
+@font-face {
+  font-family: 'r2';
+  src: url('./assets/fonts/Regular2/Inter_24pt-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'r3';
+  src: url('./assets/fonts/Regular/Actay-Regular.otf');
+}
+
+::-webkit-scrollbar {
+  width: 6px; /* для вертикального скролла */
+  height: 6px; /* для горизонтального скролла */
+}
+
+::-webkit-scrollbar-track {
+  background: #b6b6b6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--black);
+  border-radius: 5px; /* закругление углов */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #414141;
+}
+
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+
+/*
+.container-section {
+  
+}
+*/
+
+.main-padding {
+  padding-left: 12%;
+  padding-right: 12%;
+}
+
+.main-magrin {
+  margin: 0 auto;
+  width: 76%;
+}
+
+.border {
+  border: 1px solid #000;
+}
+
+.red-catalog p {
+  color: #E2201E;
+}
+
+.red-catalog a {
+  color: #E2201E;
+}
+
+.red-header-link {
+  color: #E2201E;
+}
+
+.red-catalog span::after {
+  background: #E2201E;
+}
+
+.red-catalog span::before {
+  background: #E2201E;
+}
+
+
+
+@media (max-width: 1400px) {
+  .main-padding {
+    padding-left: 2%;
+    padding-right: 2%;
+  }
+
+  .main-magrin {
+    margin: 0 auto;
+    width: 96%;
+  }
+
+}

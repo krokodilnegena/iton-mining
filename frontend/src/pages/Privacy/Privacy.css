@@ -1,0 +1,41 @@
+.privacy {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(50px, calc(var(--index) * 2), 100px);
+}
+
+.privacy-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(35px, calc(var(--index) * 1.5), 70px);
+}
+
+.privacy-content-container {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(20px, calc(var(--index) * 1), 50px);
+}
+
+.privacy-content-container-title h2 {
+    font-size: clamp(15px, calc(var(--index) * .6), 29px);
+    font-family: 'b3';
+}
+
+.privacy-content-container-item strong {
+    font-family: 'b3';
+}
+
+.privacy-content-container-item p,
+.privacy-content-container-item strong,
+.privacy-content-container-item li {
+    font-size: clamp(14px, calc(var(--index) * .56), 26px);
+}
+
+.privacy-content-container-item ul {
+    margin: clamp(15px, calc(var(--index) * .5), 40px) 0;
+    list-style: inside;
+}
+
+.privacy-content-container-item li {
+    list-style-type: decimal;
+}

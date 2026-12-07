@@ -1,0 +1,36 @@
+.catalog-section-container-right-side-asic-list-item {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(7px, calc(var(--index) * .2), 30px);
+    border: 1px solid rgba(0,0,0,0.15);
+    border-radius: 10px;
+    padding: clamp(10px, calc(var(--index) * .3), 40px);
+}
+
+.catalog-section-container-right-side-asic-list-item img {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.catalog-section-container-right-side-asic-list-item-property {
+    margin: calc(var(--index) * .5) 0;
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * .3);
+}
+
+.catalog-section-container-right-side-asic-list-item-property p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.catalog-section-container-right-side-asic-list-item-price {
+    font-family: 'b1';
+    display: flex;
+    gap: calc(var(--index) * .2);
+    align-items: center;
+}
+
+.catalog-section-container-right-side-asic-list-item-price span {
+    font-size: calc(var(--index) * .5);
+}

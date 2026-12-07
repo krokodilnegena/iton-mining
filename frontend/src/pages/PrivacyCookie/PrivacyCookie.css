@@ -1,0 +1,15 @@
+.privacy-cookie {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(50px, calc(var(--index) * 2), 100px);
+}
+.privacy-cookie-content h2 {
+    font-size: clamp(15px, calc(var(--index) * .6), 29px);
+    font-family: 'b3';
+}
+
+.privacy-cookie-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(35px, calc(var(--index) * 1.5), 70px);
+}

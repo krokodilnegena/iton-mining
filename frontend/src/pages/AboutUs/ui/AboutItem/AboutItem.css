@@ -1,0 +1,125 @@
+.about-us-section-logistic-item {
+    border: 1px solid rgba(0,0,0, .15);
+    padding: calc(var(--index) * 1);
+    border-radius: calc(var(--index) * .5);
+    display: grid;
+    grid-template-columns: 1.5fr 4fr;
+    grid-column-gap: calc(var(--index) * 1.5);
+}
+
+.about-us-section-logistic-item-left {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--index) * .8);
+}
+
+.about-us-section-logistic-item-left h1 {
+    font-family: 'b1';
+}
+
+.about-us-section-logistic-item-left p {
+    color: rgba(0, 0, 0, .65);
+}
+
+
+
+
+
+.about-us-section-logistic-item-right {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(20px, calc(var(--index) * 1), 60px);
+}
+
+.about-us-section-logistic-item-right-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: calc(var(--index) * .7);
+}
+
+.about-us-section-logistic-item-right-container-item {
+    border: 1px solid rgba(0,0,0, .15);
+    padding: calc(var(--index) * .7);
+    border-radius: calc(var(--index) * .5);
+    min-height: calc(var(--index) * 12);
+    display: flex;
+    align-items: end;
+    position: relative;
+    transition: .3s ease all;
+
+    &:hover {
+        background: var(--main-color);
+    }
+}
+
+.about-us-section-logistic-item-right-container-item img {
+    position: absolute;
+    top: calc(var(--index) * .7);
+    right: calc(var(--index) * .7);
+    filter: invert(0%);
+    transition: .3s all ease;
+}
+
+.about-us-section-logistic-item-right-container-item h1 {
+    font-family: 'b1';
+    transition: .3s all ease;
+}
+
+.about-us-section-logistic-item-right-container-item:hover h1 {
+    color: #fff;
+    transition: .3s all ease;
+}
+
+.about-us-section-logistic-item-right-container-item:hover img {
+    filter: invert(100%);
+    transition: .3s all ease;
+}
+
+.about-us-section-logistic-item-right-description {
+    color: rgba(0, 0, 0, .65);
+}
+
+.about-us-section-logistic-item-right-link {
+    display: flex;
+    width: fit-content;
+    gap: calc(var(--index) * .3);
+    align-items: center;
+    transition: all .3s ease;
+
+    &:hover {
+        gap: calc(var(--index) * .45);
+    }
+}
+
+
+
+@media (max-width: 1280px) {
+    .about-us-section-logistic-item {
+        grid-template-columns: 1fr;
+        grid-row-gap: calc(var(--index) * 1);
+    }
+}
+
+@media (max-width: 860px) {
+    .about-us-section-logistic-item-right-container {
+        grid-template-columns: 1fr 1fr;
+        grid-row-gap: calc(var(--index) * .7);
+    }
+
+    .about-us-section-logistic-item-right-container-item:last-child {
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+}
+
+@media (max-width: 500px) {
+    .about-us-section-logistic-item-right-container {
+        grid-template-columns: 1fr;
+        grid-row-gap: calc(var(--index) * .7);
+    }
+
+    .about-us-section-logistic-item-right-container-item:last-child {
+        grid-column-start: 1;
+        grid-column-end: 2;
+    }
+}
